@@ -106,6 +106,7 @@ h3,
   justify-self: start;
   font-size: 18px;
   letter-spacing: -0.04em;
+  text-transform: none;
 }
 
 .brand-mark {

@@ -5,7 +5,7 @@ export default function AppDownload() {
     <section className="app-download" id="download-app" aria-labelledby="app-download-title">
       <div className="app-download-copy">
         <p className="eyebrow dark"><span /> Your training, on your phone</p>
-        <h2 id="app-download-title">Meet <span>beefit</span></h2>
+        <h2 id="app-download-title">Meet <span>BEEFit</span></h2>
         <p className="app-download-description">
           Keep your sets, weights and progress together. Plan a workout, time your
           rest and pick up where you left off, even when you&apos;re offline.
@@ -21,7 +21,7 @@ export default function AppDownload() {
       <div className="app-download-card">
         <div className="app-download-platform">
           <span className="app-download-symbol" aria-hidden="true">↓</span>
-          <div><strong>beefit for Android</strong><span>Free · Android 7.0 or newer</span></div>
+          <div><strong>BEEFit for Android</strong><span>Free · Android 7.0 or newer</span></div>
         </div>
         {apkUrl ? (
           <>

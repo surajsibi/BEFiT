@@ -212,9 +212,9 @@ export default function Home() {
   return (
     <main id="top">
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="RepReady home">
-          <span className="brand-mark">R</span>
-          <span>REPREADY</span>
+        <a className="brand" href="#top" aria-label="BEEFit home">
+          <span className="brand-mark">B</span>
+          <span>BEEFit</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#muscle-groups">Body parts</a>
@@ -479,7 +479,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <a className="brand footer-brand" href="#top"><span className="brand-mark">R</span><span>REPREADY</span></a>
+        <a className="brand footer-brand" href="#top"><span className="brand-mark">B</span><span>BEEFit</span></a>
         <p>Exercise data and images from <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noreferrer">Free Exercise DB</a> (Unlicense).</p>
         <a href="#top">Back to top ↑</a>
       </footer>

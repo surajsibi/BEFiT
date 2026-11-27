@@ -1,4 +1,4 @@
-# RepReady
+# BEEFit
 
 A responsive Next.js exercise reference with 873 movement guides. Chest, back, legs, shoulders, arms, and core each have a sample workout and more than 50 relevant exercises. Users can filter the library by sub-muscle or movement focus, equipment, difficulty, training type, and primary/supporting muscle role.
 
@@ -42,9 +42,9 @@ The local catalog is sourced from [Free Exercise DB](https://github.com/yuhonas/
 Because the images are hosted externally, visitors need an internet connection to see them. The interface provides an image-unavailable fallback if the CDN cannot be reached.
 
 
-## beefit Android download
+## BEEFit Android download
 
-The home page includes a beefit download section, linked from the header,
+The home page includes a BEEFit download section, linked from the header,
 hero and mobile navigation. It shows "Android download coming soon" until a
 real APK or a hosted download URL is supplied. The website and Android app
 remain separate: the APK installs the workout-tracking app.
@@ -87,6 +87,6 @@ then tap **Install**. Android 7.0 or newer is required; this APK is not for iPho
 References: [Flutter Android builds](https://docs.flutter.dev/deployment/android)
 and [Next.js static files](https://nextjs.org/docs/app/api-reference/file-conventions/public-folder).
 
-The Netlify configuration selects the signed beefit 2.1.0 APK hosted in this project's
+The Netlify configuration selects the signed BEEFit 2.1.0 APK hosted in this project's
 [GitHub release](https://github.com/surajsibi/GymGuide/releases/tag/beefit-v2.1.0).
 The release must be published before deploying this download configuration.
